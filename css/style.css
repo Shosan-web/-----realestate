@@ -1302,23 +1302,22 @@ img {
 }
 .contact-form__checkboxes {
   margin-top: 1rem;
-  display: flex;
-  gap: 1.5rem 3.4rem;
-  align-items: center;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  row-gap: 1.5rem;
 }
 @media (max-width: 767px) {
   .contact-form__checkboxes {
     margin-top: 0rem;
     width: 14.2rem;
-    display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 0.5rem 1.6rem;
   }
 }
 @media (max-width: 330px) {
   .contact-form__checkboxes {
-    gap: 0.5rem 0.6rem;
+    -moz-column-gap: 0.6rem;
+         column-gap: 0.6rem;
   }
 }
 .contact-form__checkbox-item {
@@ -1341,7 +1340,6 @@ img {
 @media (max-width: 767px) {
   .contact-form__checkbox-label {
     gap: 1rem;
-    width: 14.2rem;
     font-size: 1.6rem;
     line-height: 1.5625;
   }
