@@ -1128,19 +1128,17 @@ img {
         }
         &__checkboxes {
             margin-top: 1rem;
-            display: flex;
-            gap: 1.5rem 3.4rem;
-            align-items: center;
-            flex-wrap: wrap;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            row-gap: 1.5rem;
             @media (max-width: 767px) {
                 margin-top: 0rem;
                 width: calc(2rem + 1rem + 11.2rem);
-                display: grid;
                 grid-template-columns: repeat(2, 1fr);
                 gap: 0.5rem 1.6rem;
             }
             @media (max-width: 330px) {
-                gap: 0.5rem 0.6rem;
+                column-gap: 0.6rem;
             }
         }
         &__checkbox-item {
@@ -1159,7 +1157,6 @@ img {
             position: relative;
             @media (max-width: 767px) {
                 gap: 1rem;
-                width: calc(2rem + 1rem + 11.2rem);
                 font-size: 1.6rem;
                 line-height: calc(25 / 16);
             }
